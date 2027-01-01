@@ -19,7 +19,7 @@
 
 ### `01.` About
 
-Informatics Engineering undergraduate at **Universitas Muhammadiyah Riau** (`3.92 / 4.0` GPA) and freelance fullstack developer with over <!--years-->4<!--/years--> years of experience building web apps, enterprise information systems, and SaaS products. Founder of **[HanDigital](https://handigital.biz.id)** — helping businesses and organizations ship production-grade digital software. Full background and credentials are on **[hannn.my.id](https://hannn.my.id)**.
+Informatics Engineering undergraduate at **Universitas Muhammadiyah Riau** (`3.92 / 4.0` GPA) and freelance fullstack developer with over <!--years-->5<!--/years--> years of experience building web apps, enterprise information systems, and SaaS products. Founder of **[HanDigital](https://handigital.biz.id)** — helping businesses and organizations ship production-grade digital software. Full background and credentials are on **[hannn.my.id](https://hannn.my.id)**.
 
 <details>
 <summary><b>HanDigital Services</b> &nbsp;·&nbsp; click to expand</summary>
